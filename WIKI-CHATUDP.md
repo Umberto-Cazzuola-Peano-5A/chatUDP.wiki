@@ -25,4 +25,4 @@ CODICE:
     username = tastiera.nextLine();
 
 
-2.Come seconda modifica ho inserito l'interfaccia grafica GUI utilizzando il JFrame. 
+2. Come seconda modifica ho inserito l'interfaccia grafica GUI utilizzando il JFrame. 
