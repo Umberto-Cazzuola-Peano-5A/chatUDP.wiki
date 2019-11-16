@@ -22,4 +22,5 @@ CODICE:
     String user= tastiera.nextLine();
     
     messaggio = user+": "+tastiera.nextLine();
+
 2.Come seconda modifica ho inserito l'interfaccia grafica GUI utilizzando il JFrame. 
