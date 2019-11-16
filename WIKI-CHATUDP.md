@@ -15,6 +15,7 @@ Al progetto originale ho aggiunto aggiunto due funzioni:
 
 ## MODIFICHE APPORTATE
 1. Nella classe SendUserToServer ho permesso all'utente di inserire il suo username così da poter essere riconosciuto dagli altri client. Quindi dopo aver inserito l'username da tastiera, ho dovuto unire nella variabile messaggio sia l'username che il messaggio da inviare.
+
 CODICE:
 
     System.out.println("usarname: ");         
@@ -22,5 +23,6 @@ CODICE:
     String user= tastiera.nextLine();
     
     messaggio = user+": "+tastiera.nextLine();
+
 
 2.Come seconda modifica ho inserito l'interfaccia grafica GUI utilizzando il JFrame. 
